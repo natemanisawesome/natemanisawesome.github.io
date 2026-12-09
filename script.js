@@ -33,8 +33,8 @@ async function loadConfig() {
     ],
     favorites: [
       { label: "Left-Sided Studios", href: "https://leftsidedstudios.com/", description: "My Game Studio" },
-      { label: "WASM.rip", href: "https://wasm.rip/", description: "Web ports of some cool games" },
-      { label: "Nate's Things", href: "https://nathanielvisawesome.github.io/NatesThings", description: "My site which I bet students will enjoy." }
+      { label: "Surfer", href: "https://natemanisawesome.github.io/surfer-new", description: "One of the best pages in my collection." },
+      { label: "Nate's Things", href: "https://natemanisawesome.github.io/NatesThings", description: "My site which I bet ya'll will enjoy." }
     ],
     guestbookUrl: "https://nateman.atabook.org/",
     webring: {
